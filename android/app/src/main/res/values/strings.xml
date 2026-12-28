@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Urdu Voice AI</string>
+    <string name="ime_name">Urdu Voice AI (Offline)</string>
+    <string name="subtype_urdu_voice">Urdu Voice Offline AI</string>
+    <string name="status_ready">اردو</string>
+    <string name="status_loading">لوڈ ہو رہا ہے…</string>
+    <string name="status_listening">سن رہا ہے…</string>
+    <string name="status_processing">مکمل کر رہا ہے…</string>
+    <string name="status_no_permission">مائیک کی اجازت دیں</string>
+    <string name="hint_tap_to_speak">بولنے کے لیے دبائیں</string>
+    <string name="hint_listening">بولیں… رکنے کے لیے دبائیں</string>
+    <string name="space_label">مسافت</string>
+</resources>

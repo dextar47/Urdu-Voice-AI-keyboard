@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_background">#EEF1F6</color>
+    <color name="kb_surface">#FFFFFF</color>
+    <color name="kb_surface_subtle">#E2E7F0</color>
+    <color name="kb_ripple">#1F000000</color>
+    <color name="kb_text_primary">#111827</color>
+    <color name="kb_text_secondary">#6B7280</color>
+    <color name="kb_icon">#374151</color>
+    <color name="kb_accent">#0F9D58</color>
+    <color name="kb_accent_soft">#220F9D58</color>
+    <color name="kb_listening">#EF4444</color>
+    <color name="kb_listening_pulse">#33EF4444</color>
+    <color name="kb_loading">#D97706</color>
+    <color name="kb_processing">#2563EB</color>
+</resources>

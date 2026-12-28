@@ -1,0 +1,22 @@
+# Rust build artifacts & local NDK paths
+/native/tinyasr-jni/target/
+/native/tinyasr-jni/.cargo/config.toml
+/third_party/tinyasr/target/
+
+# Android / Gradle build artifacts
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+
+# Release signing secrets & local store assets (NEVER commit to public GitHub!)
+*.jks
+*.keystore
+keystore.properties
+/playstore/
+
+# IDE / OS
+.vscode/
+*.iml
+.idea/
+.DS_Store
